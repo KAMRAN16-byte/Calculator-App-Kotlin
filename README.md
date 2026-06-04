@@ -61,8 +61,8 @@ git clone https://github.com/KAMRAN16-byte/Calculator-App-Kotlin
 3. Run the application on an emulator or Android device.
 
 ## 📸 Demo Video
+https://github.com/user-attachments/assets/56e33252-a272-4e6b-a943-d57686367ccc
 
-Add screenshots of your calculator app here.
 
 ## 💡 Learning Outcomes
 
